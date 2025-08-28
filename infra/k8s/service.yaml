@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: funny-aarohi-41b1471919-srv
+spec:
+  selector:
+    app: funny-aarohi-41b1471919
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
